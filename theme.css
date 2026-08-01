@@ -380,9 +380,9 @@ body {
    Reuses Obsidian's per-type --callout-color (set above to docgen semantics). */
 .callout {
 	border: 1px solid var(--border);
-	border-left: 2px solid rgb(var(--callout-color));
+	border-left: 2px solid var(--callout-color);
 	border-radius: 0 var(--r-md) var(--r-md) 0;
-	background: linear-gradient(to right, rgba(var(--callout-color), 0.12), transparent 55%);
+	background: linear-gradient(to right, color-mix(in srgb, var(--callout-color) 12%, transparent), transparent 55%);
 	padding: 12px 16px;
 	mix-blend-mode: var(--callout-blend-mode);
 }
@@ -396,7 +396,7 @@ body {
 	color: var(--text);
 }
 .callout-icon { display: inline-grid; place-items: center; }
-.callout-icon .svg-icon { color: rgb(var(--callout-color)); width: 16px; height: 16px; }
+.callout-icon .svg-icon { color: var(--callout-color); width: 16px; height: 16px; }
 
 /* 4d · code — framed block + inline chip */
 .markdown-rendered pre {
